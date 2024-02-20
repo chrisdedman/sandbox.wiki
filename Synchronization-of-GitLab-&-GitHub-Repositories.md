@@ -3,12 +3,15 @@ Configuration for mirroring **GitHub** and **GitLab** repository from your local
 ```zsh
 1. git clone git@github.com:<username>/<repo>.git
 2. git remote add gitlab git@gitlab.com:<username>/<repo>.git
+
 3. Set origin to pull on one remote url
   3.1 git remote rename origin github
   3.2 git remote add origin git@github.com:<username>/<repo>.git
+
 4. Set origin to push on both remote url
   4.1 git remote set-url --add origin git@github.com:<username>/<repo>.git
   4.2 git remote set-url --add origin git@gitlab.com:<username>/<repo>.git
+
 5. git push origin
 ```
 
